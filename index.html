@@ -1,48 +1,98 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Basic HTML</title>
-    <link rel="stylesheet" href="css/style.css">
-    <style>
-        h1{
-            color: green;
-        }
-        p{
-            color:brown;
-        }
-    </style>
+    <title>Web Form</title>
 </head>
 <body>
- <h1 style="color:red;">Heading 1<br>เฮดดิ้ง 1</h1>
- <h2 style="color:blue;">Heading 2</h2>
- <h3>Heading 3</h3>
- <h4>Heading 4</h4>
- <h5>Heading 5</h5>
- <h6>Heading 6</h6>
- <hr>
- <p>first paragraph.</p>
- <p>another paragraph</p>
- <a href="https://wwww.ubru.ac.th" target="_blank"title="มหาวิทยาลัยราชภัฏอุบลราชธานี">UBRU</a>
- <img src="img/pikachu.png" alt="Pikachu" width="64" height="64">
- <a href="https://www.google.com" target="_blank">
-   <img src="img/google.png" alt="google logo" width="64" height="64">
-</a>
-<img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/499.png" alt="Pignite">
-<h4>
-    <!-- my comment -->
-    E= mc<sup>2</sup>
-</h4>
-<p>
-    <mark>Lorem ipsum dolor sit amet consectetur adipisicing</mark>  elit. Dolorem quis sunt, quos quibusdam, soluta architecto quia culpa animi necessitatibus optio voluptatum nisi explicabo cupiditate eveniet aspernatur tempore. Sunt, quas magnam?
-    Consectetur, cupiditate. Dolorum, deleniti quas. Culpa aut obcaecati cupiditate unde praesentium laudantium sequi! Doloremque, dolor! Tenetur, nam veritatis. Illo est, dignissimos obcaecati quas voluptatibus expedita totam similique esse impedit laboriosam!
-    Error facere animi quas molestias odio excepturi quidem inventore natus libero repudiandae ipsum sit nisi, fugiat dicta vel saepe, neque ea corporis tenetur iure, illum placeat deleniti consectetur. Commodi, error.
-    Sint, similique aliquid non sed omnis a ea dolores, neque quis quos, iste explicabo minima dolorem earum itaque veniam officiis. Velit quidem temporibus culpa nesciunt voluptatum sit, eum placeat quibusdam!
-    Est id rerum quam quibusdam dolorem placeat? Adipisci dicta corporis, debitis vel ullam maxime voluptatum, rem, incidunt veniam laborum iure quisquam voluptate magni aliquam! Iure nobis soluta libero natus sed?
-  </p>
-  <p>
-    <del>ฟลุตอิเหนาเมาท์แดนซ์</del> คอลัมนิสต์ เวอร์ สเตย์โรแมนติกตัวเองลีก โปรเจ็กเตอร์จิตเภท วาทกรรมหม่านโถวซิงคีตกวี ฮ็อตสามแยกเทคโนแครตเอ๋อ ﻿กรรมาชนแจ๊กเก็ตอิกัวนา ซีรีส์ แอลมอนด์ต่อรองศึกษาศาสตร์งั้นปาสเตอร์ แพตเทิร์นกระดี๊กระด๊า กลาสแจ๊สไรเฟิลฮัลโหลคอนแทค เจ๊าะแจ๊ะโปรเจ็กเตอร์ล็อตรีพอร์ทความหมาย โนติสเบิร์นโฮมเวณิกาคอนแท็ค เคลื่อนย้ายซังเตฮวงจุ้ยหลวงตาดัมพ์ พันธุวิศวกรรม
-</p>
+  <h3 style="text-align: center;">แบบสอบถาม</h3> 
+  <hr>
+  <form action="" method="get" >
+    <table align="center" style="background-color: #f3e5d0;" cellpadding="5">
+        <tr>
+            <td colspan="2"><b>ข้อมูลผู้ตอบแบบสอบถาม</b></td>
+        </tr>
+        <tr>
+            <td><b>ชื่อ-นามสกุล:</b></td>
+            <td><input type="text" name="fullname" size="35"></td>
+        </tr>
+        <tr>
+            <td><b>รหัสนักศึกษา:</b></td>
+            <td><input type="text" name="student_id" size="35"></td>
+        </tr>
+        <tr>
+            <td><b>เพศ</b></td>
+            <td>
+                <input type="radio" name="gender" value="male" checked> ชาย
+                <input type="radio" name="gender" value="female"> หญิง
+            </td>
+        </tr>
+        <tr>
+            <td valign="top"><b>สังกัดคณะ:</b></td>
+            <td>
+                <select name="faculty" size="11">
+                    <option value="วิทยาศาสตร์">คณะวิทยาศาสตร์</option>
+                    <option value="วิทยาการคอมพิวเตอร์">คณะวิทยาการคอมพิวเตอร์</option>
+                    <option value="ครุศาสตร์">ครุศาสตร์</option>
+                    <option value="บริหารธุรกิจและการจัดการ">คณะบริหารธุรกิจและการจัดการ</option>
+                    <option value="มนุษยศาสตร์และสังคมศาสตร์">มนุษยศาสตร์</option>
+                    <option value="เทคโนโลยีอุตสาหกรรม">เทคโนโลยีอุตสาหกรรม</option>
+                    <option value="เกษตรศาสตร์และเทคโนโลยี">เกษตรศาสตร์และเทคโนโลยี</option>
+                    <option value="เกษตรศาสตร์">เกษตรศาสตร์</option>
+                    <option value="พยาบาลศาสตร์">พยาบาลศาสตร์</option> 
+                    <option value="สาธารณสุขศาสตร์">สาธารณสุขศาสตร์</option> 
+                    <option value="แพทย์แผนไทยและทางเลือก">แพทย์แผนไทยและทางเลือก</option>   
+                    <option value="นิติศาสตร์">นิติศาสตร์</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2"><b>แม่สีที่ชื่นชอบ</b></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="color[]" value="red"> สีแดง
+                    <input type="checkbox" name="color[]" value="green"> สีเขียว
+                    <input type="checkbox" name="color[]" value="blue"> น้ำเงิน
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2"><b>ผลไม้ที่ชื่นชอบ</b></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <input type="checkbox" name="fruit[]" value="mango"> มะม่วง
+                        <input type="checkbox" name="fruit[]" value="custard_apple"> น้อยหน่า
+                        <input type="checkbox" name="fruit[]" value="durian"> ทุเรียน
+                        <br>
+                        <input type="checkbox" name="fruit[]" value="logan"> ลำไย
+                        <input type="checkbox" name="fruit[]" value="guava"> ฝรั่ง
+                        <input type="checkbox" name="fruit[]" value="watermelon"> แตงโม
+                        </td>
+               </tr>
+                <tr>
+                    <td colspan="2"><b>อาหารที่ชื่นชอบ</b></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <input type="checkbox" name="food[]" value="tomyumkong"> ต้มยำกุ้ง
+                        <input type="checkbox" name="food[]" value="omelet"> ไข่เจียวหมูสับ
+                        <input type="checkbox" name="food[]" value="tomkha"> แกงข่าไก่
+                        <br>
+                        <input type="checkbox" name="food[]" value="greencurry"> แกงเขียวหวาน
+                        <input type="checkbox" name="food[]" value="padthai"> ผัดไทย
+                        <input type="checkbox" name="food[]" value="radna"> ราดหน้าหมี่กรอบ
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="บันทึกข้อมูล">
+                    </td>
+                </tr>
+                
+    </table>
+  </form>
+
 </body>
 </html>
